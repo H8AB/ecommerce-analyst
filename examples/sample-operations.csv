@@ -1,0 +1,9 @@
+platform,site,currency,category,period,sku,visits,orders,units,gross_revenue,discounts,refunds,cogs,platform_fees,fulfillment,ad_spend,stockout_days
+Amazon,US,USD,Drinkware / Insulated Bottles,2026-09,AMZ-BOTTLE-1,10000,400,410,12000,500,300,4200,1800,1200,1700,0
+Amazon,US,USD,Drinkware / Tumblers,2026-09,AMZ-TUMBLER-1,6000,210,220,7350,350,200,2730,1100,650,800,1
+Amazon,US,USD,Drinkware / Insulated Bottles,2026-10,AMZ-BOTTLE-1,12000,420,430,12600,650,450,4410,1890,1260,2600,0
+Amazon,US,USD,Drinkware / Tumblers,2026-10,AMZ-TUMBLER-1,6500,200,210,7000,400,250,2600,1050,620,1100,2
+Shopee,MY,MYR,Drinkware / Insulated Bottles,2026-09,SHP-BOTTLE-1,18000,720,740,43200,3600,900,15840,4300,3500,5200,0
+Shopee,MY,MYR,Drinkware / Tumblers,2026-09,SHP-TUMBLER-1,11000,330,340,23100,2000,700,8580,2300,1800,3300,1
+Shopee,MY,MYR,Drinkware / Insulated Bottles,2026-10,SHP-BOTTLE-1,21500,920,950,55200,4200,1100,20240,5600,4600,6000,0
+Shopee,MY,MYR,Drinkware / Tumblers,2026-10,SHP-TUMBLER-1,12000,350,360,24500,2300,800,9100,2450,1900,3900,1
