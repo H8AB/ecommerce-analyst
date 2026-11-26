@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ecommerce Analyst · Case reports</title>
+  <meta name="description" content="Open the synthetic Ecommerce Analyst case reports directly in a browser.">
+  <style>
+    *{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:#17303c;background:#edf2f1}
+    header{background:radial-gradient(circle at 80% 0%,#285c64,#102b3b 65%);color:white;padding:70px 24px 84px}
+    .wrap{max-width:1040px;margin:auto}h1{font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.1;letter-spacing:-.05em;max-width:750px;margin:15px 0}
+    .kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:#92d6ca}header p{max-width:720px;color:#d1e1e5;font-size:1.08rem}
+    main{max-width:1040px;margin:-45px auto 60px;padding:0 24px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+    .card{display:block;text-decoration:none;background:white;color:inherit;border:1px solid #d7e3e3;border-top:5px solid #087d70;border-radius:15px;padding:27px;box-shadow:0 12px 30px #12334213}
+    .card.secondary{border-top-color:#bb7849}.card:hover,.card:focus-visible{border-color:#087d70;transform:translateY(-2px)}.card small{font-size:.76rem;letter-spacing:.11em;font-weight:800;color:#087d70}.card h2{margin:10px 0;font-size:1.55rem;line-height:1.24}.card p{color:#526c78;margin:0 0 18px}.card b{color:#086e64}
+    .note{margin-top:25px;background:#fff8e8;border-left:4px solid #ba7b1c;padding:17px 20px;border-radius:8px}.links{display:flex;flex-wrap:wrap;gap:15px;margin-top:20px}.links a{color:#086e64}
+    @media(max-width:650px){header{padding:48px 20px 76px}.grid{grid-template-columns:1fr}main{padding:0 16px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><span class="kicker">ECOMMERCE ANALYST · OPEN CASES</span><h1>From operating data to a testable decision.</h1><p>Two sites, two months, one fully synthetic example. Open the complete HTML report directly in your browser, then inspect its data and calculation rules.</p></div></header>
+  <main>
+    <div class="grid">
+      <a class="card" href="examples/case-report.html"><small>DEFAULT · ENGLISH</small><h2>Open the business diagnosis</h2><p>See a site-level contribution bridge, category signals, evidence limits, and recommended tests.</p><b>Read the English report →</b></a>
+      <a class="card secondary" href="examples/case-report.zh-CN.html" lang="zh-CN"><small>OPTIONAL · 简体中文</small><h2>打开中文经营诊断</h2><p>查看站点贡献拆解、品类信号、证据边界和下一步验证行动。</p><b>阅读中文报告 →</b></a>
+    </div>
+    <p class="note"><strong>Demonstration data only.</strong> The Amazon US and Shopee MY records are invented. The reports do not describe real market demand, platform performance, or company results.</p>
+    <nav class="links" aria-label="Project resources"><a href="https://github.com/H8AB/ecommerce-analyst">Source and installation guide</a><a href="https://github.com/H8AB/ecommerce-analyst/blob/main/examples/sample-operations.csv">Synthetic CSV</a><a href="https://github.com/H8AB/ecommerce-analyst/blob/main/references/data-contract.md">Metric definitions</a></nav>
+  </main>
+</body>
+</html>

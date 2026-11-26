@@ -22,3 +22,5 @@
 ## 复现与限制
 
 运行 [中文使用指南中的命令](../README.zh-CN.md#1-运行案例) 可重新生成 [中文 HTML 报告](../examples/case-report.zh-CN.html)。源文件只有内部经营样式字段，没有真实公开市场样本、税费、固定开支或跨币种汇率；因此不得从案例推断市场规模、真实利润或平台排名。
+
+报告的站点图展示净收入和四项费用对贡献变化的会计影响，并把转化率、广告费率与缺货信号放在图旁边。Amazon 的 USD 1,500 贡献下降中，广告费增加在会计恒等式中对应 USD 1,200；这不能证明广告造成下降。[直接在浏览器打开报告](https://h8ab.github.io/ecommerce-analyst/examples/case-report.zh-CN.html)。

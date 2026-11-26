@@ -20,3 +20,5 @@ Net revenue = gross revenue − discounts − refunds. Contribution = net revenu
 Two periods show co-occurring changes. With no ad-attributed revenue, experiment, competitor sample, or consumer data, this case cannot establish whether advertising, product pages, or prices caused the outcome. The report frames actions as tests with success measures and stop conditions. It cannot establish total market size, real profit, or platform rank.
 
 Run the command in the [README](../README.md#run-the-example) to regenerate the [English HTML report](../examples/case-report.html). For the optional Chinese report, see [中文案例说明](CASE_STUDY_CN.md) and [中文 HTML](../examples/case-report.zh-CN.html).
+
+The report's site charts show the signed accounting effect of net revenue and four cost lines on contribution. Amazon's USD 1,500 decline includes USD 1,200 from higher ad spend under this identity; the chart does not attribute a business cause. Conversion, ad-spend ratio, and stockout signals sit beside that bridge to guide the next validation test. [Open the report directly in a browser](https://h8ab.github.io/ecommerce-analyst/examples/case-report.html).

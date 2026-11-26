@@ -4,7 +4,7 @@ Turn marketplace, site, category, and internal operating records into a traceabl
 
 **Language:** English is the default for the repository, local web form, and generated reports. [简体中文说明](README.zh-CN.md) and a Chinese report option are available.
 
-> **Synthetic example.** The Amazon US and Shopee MY records in this repository are invented for demonstration. They do not describe real marketplace demand or company performance. [Read the case study](docs/CASE_STUDY.md) · [Open the English HTML report](examples/case-report.html) · [Open the Chinese report](examples/case-report.zh-CN.html).
+> **Synthetic example.** The Amazon US and Shopee MY records in this repository are invented for demonstration. They do not describe real marketplace demand or company performance. [Open the reports in a browser](https://h8ab.github.io/ecommerce-analyst/) · [English HTML report](https://h8ab.github.io/ecommerce-analyst/examples/case-report.html) · [Chinese HTML report](https://h8ab.github.io/ecommerce-analyst/examples/case-report.zh-CN.html) · [Case study](docs/CASE_STUDY.md).
 
 ## Questions it can answer
 
@@ -28,7 +28,7 @@ python3 scripts/analyze.py \
   --source-note 'Synthetic records in examples/sample-operations.csv; September and October 2026; eight SKU-month rows; all values are for demonstration.'
 ```
 
-Open `examples/case-report.html` in a browser. For a Chinese report, add `--lang zh`, choose a Chinese title and source note, and write to a separate HTML file. The input and output work offline.
+The [hosted example](https://h8ab.github.io/ecommerce-analyst/examples/case-report.html) opens directly in a browser. The generated file also works offline. For a Chinese report, add `--lang zh`, choose a Chinese title and source note, and write to a separate HTML file.
 
 ## Analyze your own data
 

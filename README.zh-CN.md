@@ -4,7 +4,7 @@
 
 把电商平台、站点、品类与企业经营记录转成可追溯的决策分析，默认输出独立 HTML。技能负责分析流程；随附的 Python 程序负责校验 CSV、计算指标和生成报告。使用 Python 3.9+，无需第三方运行依赖。
 
-> **案例是模拟数据。** 仓库中的 Amazon 美国站和 Shopee 马来西亚站记录均为合成样例，不代表真实平台或企业业绩。[阅读完整案例](docs/CASE_STUDY_CN.md) · [打开中文 HTML 报告](examples/case-report.zh-CN.html)
+> **案例是模拟数据。** 仓库中的 Amazon 美国站和 Shopee 马来西亚站记录均为合成样例，不代表真实平台或企业业绩。[直接打开中文 HTML 报告](https://h8ab.github.io/ecommerce-analyst/examples/case-report.zh-CN.html) · [阅读完整案例](docs/CASE_STUDY_CN.md)
 
 ## 能解决什么问题
 

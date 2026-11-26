@@ -26,6 +26,7 @@ class ReportTests(unittest.TestCase):
         self.assertNotIn("<script>", html)
         self.assertIn("USD 2,320", html)
         self.assertIn("MYR 17,510", html)
+        self.assertIn('class="bridge-chart"', html)
         self.assertNotIn("USD+MYR", html)
 
     def test_rejects_duplicate_grain(self):
@@ -56,6 +57,7 @@ class ReportTests(unittest.TestCase):
         self.assertIn("Simulated example", html)
         self.assertIn("USD 2,320", html)
         self.assertIn("MYR 17,510", html)
+        self.assertIn("Signed effects sum to USD -1,500", html)
         self.assertNotIn("经营诊断", html)
         with self.assertRaisesRegex(ValueError, "lang must be en or zh"):
             make_report(self.rows, "Test", "simulated", "Synthetic records", "fr")

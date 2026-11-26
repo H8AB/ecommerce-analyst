@@ -15,7 +15,7 @@ display_name_zh: 电商分析师
 description: Analyze marketplace, site, category, and internal operating data into a traceable HTML decision report.
 description_zh: 结合外部市场与内部经营数据，诊断机会和问题并提出可验证的行动。
 description_en: Analyze marketplace and internal operating data into a traceable HTML decision report.
-version: 0.2.0
+version: 0.3.0
 author: Ecommerce Analyst Contributors
 examples_zh:
   - "分析两个站点的品类经营变化，给出下一步行动"
