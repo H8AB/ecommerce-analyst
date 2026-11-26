@@ -1,6 +1,7 @@
 # HTML report specification
 
 Default is a standalone UTF-8 `.html` with inline CSS, responsive layout, accessible contrast, semantic headings, and tables that remain readable on narrow screens. No CDN or external fonts are required.
+English is the default display language. Chinese is an optional output when the user requests it. Keep source terms and user-provided labels in their original language when translation would change meaning.
 
 Required when evidence permits:
 

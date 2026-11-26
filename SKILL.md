@@ -7,6 +7,7 @@ license: MIT
 # Ecommerce decision analysis
 
 Turn an ecommerce question into a decision with traceable evidence. Default deliverable: standalone HTML.
+Write the analysis and report in English by default. If the user requests Chinese, use Chinese; `scripts/analyze.py --lang zh` selects the Chinese renderer. Preserve source-language names, quotes, and data labels when translation would change their meaning.
 
 ## Workflow
 

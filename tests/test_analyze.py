@@ -21,7 +21,7 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(calc(groups[("Shopee", "MY", "MYR", "2026-10")])["contribution"], 17510)
 
     def test_report_marks_simulation_and_escapes_source(self):
-        html = make_report(self.rows, "演示", "simulated", "<script>alert(1)</script>")
+        html = make_report(self.rows, "演示", "simulated", "<script>alert(1)</script>", "zh")
         self.assertIn("模拟案例 · 非真实市场结论", html)
         self.assertNotIn("<script>", html)
         self.assertIn("USD 2,320", html)
@@ -35,7 +35,7 @@ class ReportTests(unittest.TestCase):
             load_stream(io.StringIO(duplicate))
 
     def test_observed_report_does_not_claim_simulation(self):
-        html = make_report(self.rows, "经营诊断", "observed", "用户导出 2026-09 至 2026-10")
+        html = make_report(self.rows, "经营诊断", "observed", "用户导出 2026-09 至 2026-10", "zh")
         self.assertIn("用户提供数据", html)
         self.assertNotIn("本报告只展示分析方法", html)
         self.assertNotIn("品类名称是演示映射", html)
@@ -46,9 +46,19 @@ class ReportTests(unittest.TestCase):
             if row["platform"] == "Amazon" and row["period"] == "2026-10":
                 row["ad_spend"] = 0
                 row["cogs"] += 3000
-        html = make_report(rows, "经营诊断", "simulated", "合成数据")
+        html = make_report(rows, "经营诊断", "simulated", "合成数据", "zh")
         self.assertIn("定位贡献下降的实际来源", html)
         self.assertNotIn("排查广告增量与转化下滑", html)
+
+    def test_default_report_is_english_and_chinese_is_optional(self):
+        html = make_report(self.rows, "Operating diagnosis", "simulated", "Synthetic records")
+        self.assertIn('<html lang="en">', html)
+        self.assertIn("Simulated example", html)
+        self.assertIn("USD 2,320", html)
+        self.assertIn("MYR 17,510", html)
+        self.assertNotIn("经营诊断", html)
+        with self.assertRaisesRegex(ValueError, "lang must be en or zh"):
+            make_report(self.rows, "Test", "simulated", "Synthetic records", "fr")
 
     def test_zero_visits_with_orders_is_rejected(self):
         text = (ROOT / "examples" / "sample-operations.csv").read_text(encoding="utf-8")

@@ -9,12 +9,13 @@ ROOT = Path(__file__).resolve().parents[1]
 FILES = ("SKILL.md", "LICENSE", "references", "scripts", "examples")
 WORKBUDDY = '''---
 name: ecommerce-analyst
-display_name: 电商分析师
+display_name: Ecommerce Analyst
 display_name_en: Ecommerce Analyst
-description: 分析电商平台、站点、品类与企业经营数据，生成可追溯的HTML决策报告。
+display_name_zh: 电商分析师
+description: Analyze marketplace, site, category, and internal operating data into a traceable HTML decision report.
 description_zh: 结合外部市场与内部经营数据，诊断机会和问题并提出可验证的行动。
 description_en: Analyze marketplace and internal operating data into a traceable HTML decision report.
-version: 0.1.0
+version: 0.2.0
 author: Ecommerce Analyst Contributors
 examples_zh:
   - "分析两个站点的品类经营变化，给出下一步行动"

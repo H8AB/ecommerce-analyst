@@ -5,7 +5,9 @@
 Run from the skill directory:
 
 ```bash
-python3 scripts/analyze.py --input examples/sample-operations.csv --output examples/case-report.html --title '保温杯经营诊断（模拟案例）' --evidence-status simulated --source-note '合成经营样例 examples/sample-operations.csv；覆盖2026-09和2026-10两个完整月份；8条SKU月记录；所有数值均为演示。'
+python3 scripts/analyze.py --input examples/sample-operations.csv --output examples/case-report.html --title 'Insulated Drinkware Operating Diagnosis (Synthetic Example)' --evidence-status simulated --source-note 'Synthetic records in examples/sample-operations.csv; September and October 2026; eight SKU-month rows; all values are for demonstration.'
 ```
 
 For real data, first map the export to `references/data-contract.md`. Set `--evidence-status observed` and provide a precise `--source-note` with source file, effective dates, scope, and exclusions. Review metric definitions before relying on the results.
+
+English is the default report language. Add `--lang zh` to generate an optional Chinese report, using a separate output path.
