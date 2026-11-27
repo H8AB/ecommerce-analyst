@@ -1,4 +1,4 @@
-# 电商分析师 · Ecommerce Analyst
+# 电商生意看明白 · Ecommerce Analyst
 
 ## 先这样用
 
